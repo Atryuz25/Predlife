@@ -1,0 +1,181 @@
+{
+  "sleep": {
+    "model": "sleep",
+    "accuracy": 0.88,
+    "classes": [
+      "Insomnia",
+      "None",
+      "Sleep Apnea"
+    ],
+    "features": [
+      "Age",
+      "gender_enc",
+      "Sleep Duration",
+      "Quality of Sleep",
+      "Physical Activity Level",
+      "Stress Level",
+      "bmi_enc",
+      "bp_sys",
+      "bp_dia",
+      "Heart Rate",
+      "Daily Steps"
+    ],
+    "feature_importance": [
+      {
+        "feature": "bp_dia",
+        "importance": 0.1969
+      },
+      {
+        "feature": "bp_sys",
+        "importance": 0.1956
+      },
+      {
+        "feature": "bmi_enc",
+        "importance": 0.1387
+      },
+      {
+        "feature": "Age",
+        "importance": 0.1113
+      },
+      {
+        "feature": "Sleep Duration",
+        "importance": 0.102
+      },
+      {
+        "feature": "Physical Activity Level",
+        "importance": 0.0878
+      }
+    ]
+  },
+  "cardio": {
+    "model": "cardio",
+    "accuracy": 0.738,
+    "classes": [
+      "No Disease",
+      "Disease"
+    ],
+    "features": [
+      "age_years",
+      "gender",
+      "height",
+      "weight",
+      "bmi",
+      "ap_hi",
+      "ap_lo",
+      "cholesterol",
+      "gluc",
+      "smoke",
+      "alco",
+      "active"
+    ],
+    "feature_importance": [
+      {
+        "feature": "ap_hi",
+        "importance": 0.6726
+      },
+      {
+        "feature": "age_years",
+        "importance": 0.1251
+      },
+      {
+        "feature": "cholesterol",
+        "importance": 0.068
+      },
+      {
+        "feature": "bmi",
+        "importance": 0.0421
+      },
+      {
+        "feature": "ap_lo",
+        "importance": 0.0242
+      },
+      {
+        "feature": "weight",
+        "importance": 0.0233
+      }
+    ]
+  },
+  "diabetes": {
+    "model": "diabetes",
+    "accuracy": 0.7792,
+    "classes": [
+      "No Diabetes",
+      "Diabetes"
+    ],
+    "features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "feature_importance": [
+      {
+        "feature": "Glucose",
+        "importance": 0.2502
+      },
+      {
+        "feature": "BMI",
+        "importance": 0.1705
+      },
+      {
+        "feature": "Age",
+        "importance": 0.1459
+      },
+      {
+        "feature": "DiabetesPedigreeFunction",
+        "importance": 0.1148
+      },
+      {
+        "feature": "Insulin",
+        "importance": 0.0949
+      },
+      {
+        "feature": "BloodPressure",
+        "importance": 0.0773
+      }
+    ]
+  },
+  "har": {
+    "model": "har",
+    "accuracy": 0.9264,
+    "classes": [
+      "LAYING",
+      "SITTING",
+      "STANDING",
+      "WALKING",
+      "WALKING_DOWNSTAIRS",
+      "WALKING_UPSTAIRS"
+    ],
+    "features": "561 sensor features",
+    "feature_importance": [
+      {
+        "feature": "tGravityAcc-mean()-X",
+        "importance": 0.0407
+      },
+      {
+        "feature": "angle(X,gravityMean)",
+        "importance": 0.0293
+      },
+      {
+        "feature": "tGravityAcc-mean()-Y",
+        "importance": 0.0288
+      },
+      {
+        "feature": "tGravityAcc-min()-X",
+        "importance": 0.0271
+      },
+      {
+        "feature": "tGravityAcc-max()-X",
+        "importance": 0.0258
+      },
+      {
+        "feature": "angle(Y,gravityMean)",
+        "importance": 0.0257
+      }
+    ]
+  }
+}

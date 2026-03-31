@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+.env.local
+.next/
+out/
+build/
+dist/
+
+# Python
+venv/
+.venv/
+env/
+.env/
+
+# Databases
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Large data (optional, but good for local repo control)
+# sleep/
+# cardio/
+# diab/
+# HAR/
